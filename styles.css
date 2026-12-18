@@ -225,9 +225,7 @@ nav a:hover, .text-link:hover, .repo-link:hover { color: var(--text); }
 .contact-icon svg { width: 20px; height: 20px; }
 .contact-label { font-size: .94rem; font-weight: 800; }
 .contact-value { color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
-.cv-actions { display: grid; justify-items: center; gap: 7px; margin-top: 23px; text-align: center; }
-.cv-actions .button:disabled { border-color: var(--line); background: var(--subtle); color: var(--muted); }
-.cv-actions p { color: var(--muted); font-size: .8rem; }
+.cv-actions { display: grid; justify-items: center; margin-top: 23px; }
 
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 77px; }

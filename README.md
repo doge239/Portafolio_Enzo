@@ -19,15 +19,9 @@ Abre `index.html` en el navegador. También puedes abrir la carpeta en Visual St
 
 Las imágenes de `assets/previews/` son capturas de las interfaces de los repositorios enlazados en cada tarjeta. Banner-2 muestra la pantalla de acceso. Parquea y Gestor de Notas muestran sus paneles con datos de demostración locales. PC Factory muestra la portada con las imágenes de productos del repositorio. EventPass muestra su especificación OpenAPI renderizada en Swagger UI y Fonda Ucenín muestra una captura del [sitio publicado](https://doge239.github.io/Ucenin-Dieciochero/). Al pulsar una portada, la captura se abre en un cuadro que se puede cerrar con el botón, con Esc o pulsando fuera.
 
-## Activar la descarga del CV
+## Currículum
 
-Guarda el PDF como `assets/cv-enzo-inostroza.pdf` y reemplaza el botón desactivado de la sección Contacto por este enlace. Quita también el mensaje con `id="cv-status"` cuando el PDF esté listo.
-
-```html
-<a class="button primary" href="./assets/cv-enzo-inostroza.pdf" download>
-  <svg aria-hidden="true"><use href="#download-icon"></use></svg> Descargar CV
-</a>
-```
+El botón **Descargar CV** de Contacto usa el archivo PDF guardado en la carpeta assets con el nombre cv-enzo-inostroza.pdf. Para actualizarlo, reemplaza ese archivo conservando su nombre.
 
 ## GitHub Pages
 
